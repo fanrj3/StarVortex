@@ -21,7 +21,7 @@
     "electron-builder": "^24.13.3"
   },
   "dependencies": {
-    "axios": "^1.6.7",
+    "axios": "^1.16.0",
     "crypto": "^1.0.1",
     "electron-store": "^8.2.0",
     "electron-updater": "^6.2.1",
